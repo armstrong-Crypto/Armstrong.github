@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Portfolio</title>
+  <style>
+    body { font-family: sans-serif; max-width: 600px; margin: auto; padding: 20px; text-align: center; }
+    h1, h2 { color: #800020; }
+    .photo { border-radius: 50%; }
+    .project { border-radius: 8px; }
+  </style>
+</head>
+<body>
+  <img class="photo" src="photo.jpg" width="150">
+
+  <h1>Armstrong Liberty</h1>
+  <p>A Multimedia Creative & Visual Designer.</p>
+
+  <h2>My projects</h2>
+  <img class="project" src="Project 1.png" width="100%">
+  <p>School poster</p>
+  <img class="project" src="Project 2.png" width="100%">
+<p>Church Poster</p>
+
+  <h2>Call: 0742976177</h2>
+  <p><a href="https://mail.google.com/mail/?view=cm&to=armstrong6703@gmail.com" target="_blank">Email me</a></p>
+<p><a href="https://wa.me/254742976177">WhatsApp me</a></p>
+</body>
+</html>
